@@ -10,7 +10,7 @@ An installer is attached to each software [Release](https://github.com/magalhaes
 
 - Download an installer from the appropriate release
 - Run the installer
-  > **NOTE: Windows may not trust the application by default (You'll see a "Windows Protected Your PC" message. You can override the smartscreen to proceed with the install. See [Security](https://github.com/magalhaesjr/NVC-Scheduler/wiki/home##Security)**
+  > **NOTE: Windows may not trust the application by default (You'll see a "Windows Protected Your PC" message. You can override the smartscreen to proceed with the install. See [Security](https://github.com/magalhaesjr/NVC-Scheduler/wiki/Home#Security)**
 - Choose an installation directory
 
 ## Uninstalling
