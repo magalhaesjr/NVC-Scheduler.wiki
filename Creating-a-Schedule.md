@@ -6,6 +6,7 @@ After installing the application ([see installation](https://github.com/magalhae
 3. Fill in team info
 4. Assign team numbers
 5. Final review and saving
+6. Upload the schedule
 
 ## Choose a template
 
@@ -33,6 +34,34 @@ Select `NEXT` to move on to the next step
 - Select `NEXT` when complete
  
 ![select_play_dates](https://github.com/magalhaesjr/NVC-Scheduler/assets/46544694/6676a66f-5a16-4d45-b738-a73db0feec3b)
+
+## Fill in team info
+
+- Select `IMPORT CSV` to import the data you exported in [Preparation](https://github.com/magalhaesjr/NVC-Scheduler/wiki/Preparation-for-Schedule-Creation#export-ids)
+- You may also manually enter team names and the team IDs
+  - **WARNING: If you enter these manually, the inputs must exactly match IDs on the website, or else you will have lots of issues later**
+- Select `NEXT` when complete
+
+![input_team_info](https://github.com/magalhaesjr/NVC-Scheduler/assets/46544694/8b3c5493-8e23-4f9c-b1ae-1dee9a7bc2b8)
+
+## Assign team numbers
+
+- You may assign each team a number to accommodate bye requests
+- Team numbers will automatically swap as they are selected
+- Select `NEXT` when complete
+
+**NOTE: There is a feature request to display the bye dates on this page to make assignment easier**
+
+## Final preview
+
+The final page allows you to see the play weeks, blackouts, and byes for the season. You can go back to any previous step by using the navigation pane at the top (see image).
+![finalize](https://github.com/magalhaesjr/NVC-Scheduler/assets/46544694/b0083a0a-d1c7-4036-9cf7-86ca1ef7eb0d)
+
+When you are satisfied, select "FINISH" and save the output files (there will be a schedule and a `byeTable` file)
+
+## Upload the schedule 
+
+
 
 
 
