@@ -32,5 +32,6 @@ Each team in your league must be assigned a unique ID for scheduling purposes. T
 ## Export IDs
 You may enter these IDs into the scheduler manually, but it is dramatically easier if you use the export feature of the web page. To export the IDs click on `Export Team/Division IDs to CSV` on the same page in the right side of the page (it's directly below `Click to use default ID` link in the above image). Save this file for use later
 
-**Proceed to [Creating a Schedule](https://github.com/magalhaesjr/NVC-Scheduler/wiki/Creating-a-Schedule)**
+
+## Proceed to [Creating a Schedule](https://github.com/magalhaesjr/NVC-Scheduler/wiki/Creating-a-Schedule)
 
