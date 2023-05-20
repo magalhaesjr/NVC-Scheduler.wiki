@@ -61,7 +61,15 @@ When you are satisfied, select "FINISH" and save the output files (there will be
 
 ## Upload the schedule 
 
+- Go to the schedule upload page in the back-end of the website [Schedule Upload](https://newportvolleyballclub.sportngin.com/schedule_import)
+- Select `browse` and then choose the schedule (not the byeTable) to upload
+- Select `IMPORT SCHEDULE`
 
+
+**WARNING: NEVER SELECT `Replace all previously uploaded events` BOX. THIS WILL ERASE ALL UPLOADED SCHEDULES FOR THE SEASON!!!**
+
+
+![upload](https://github.com/magalhaesjr/NVC-Scheduler/assets/46544694/0acd30a1-1590-4be4-9c2b-4765af009028)
 
 
 
